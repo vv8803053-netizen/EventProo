@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "444820865886",
+    "project_id": "eventpro4-757a3",
+    "storage_bucket": "eventpro4-757a3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:444820865886:android:3b8554ea38396bcd6345cf",
+        "android_client_info": {
+          "package_name": "com.example.eventpro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzRfokBHzVJ9rKVEaq4ga3uvjxDI7GOSA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

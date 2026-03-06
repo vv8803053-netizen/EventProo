@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/beige_light">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/tvFormTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="New Proposal"
+            android:textColor="@color/text_brown"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="20dp"/>
+
+        <EditText android:id="@+id/etTitle" android:layout_width="match_parent" android:layout_height="50dp" android:hint="Title" android:background="@android:drawable/editbox_background" android:layout_marginBottom="10dp" android:padding="10dp"/>
+        <EditText android:id="@+id/etDescription" android:layout_width="match_parent" android:layout_height="100dp" android:hint="Description" android:gravity="top" android:background="@android:drawable/editbox_background" android:layout_marginBottom="10dp" android:padding="10dp"/>
+        <EditText android:id="@+id/etDate" android:layout_width="match_parent" android:layout_height="50dp" android:hint="Date (e.g. 12/12/2026)" android:background="@android:drawable/editbox_background" android:layout_marginBottom="10dp" android:padding="10dp"/>
+        <EditText android:id="@+id/etVenue" android:layout_width="match_parent" android:layout_height="50dp" android:hint="Venue" android:background="@android:drawable/editbox_background" android:layout_marginBottom="10dp" android:padding="10dp"/>
+        <EditText android:id="@+id/etBudget" android:layout_width="match_parent" android:layout_height="50dp" android:hint="Budget (RM)" android:inputType="number" android:background="@android:drawable/editbox_background" android:layout_marginBottom="10dp" android:padding="10dp"/>
+        <EditText android:id="@+id/etOrganizer" android:layout_width="match_parent" android:layout_height="50dp" android:hint="Organizer Name" android:background="@android:drawable/editbox_background" android:layout_marginBottom="20dp" android:padding="10dp"/>
+
+        <EditText
+            android:id="@+id/etFileLink"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Paste Image/PDF Link here (Optional)"
+            android:background="@android:drawable/editbox_background"
+            android:layout_marginBottom="20dp"
+            android:padding="10dp"/>
+
+
+        <Button
+            android:id="@+id/btnSubmit"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="SUBMIT PROPOSAL"
+            android:backgroundTint="@color/beige_dark"
+            android:textColor="@color/white" />
+
+
+    </LinearLayout>
+</ScrollView>
