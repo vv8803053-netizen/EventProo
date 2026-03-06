@@ -12,3 +12,4 @@ data class Proposal(
     var organizer: String? = null,
     var fileLink: String? = null // TAMBAH INI supaya sama dengan XML kau!
 )
+

@@ -64,3 +64,4 @@ class AddProposalActivity : AppCompatActivity() {
         }
     }
 }
+

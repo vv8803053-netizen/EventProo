@@ -18,3 +18,4 @@ class ItemProposal : AppCompatActivity() {
         }
     }
 }
+

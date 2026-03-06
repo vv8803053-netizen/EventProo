@@ -31,3 +31,4 @@ class ProposalAdapter(
 
     override fun getItemCount(): Int = proposalList.size
 }
+

@@ -21,4 +21,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "EventPro"
 include(":app")
- 
+
